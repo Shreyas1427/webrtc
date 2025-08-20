@@ -96,6 +96,7 @@ const App = () => {
     
     ws.onopen = () => {
       console.log('Connected to signaling server');
+      setConnectionStatus('connected');
       wsReadyRef.current = true;
       
       // Send join room message
