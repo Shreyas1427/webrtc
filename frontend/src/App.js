@@ -88,7 +88,7 @@ const App = () => {
   // Connect to signaling server
   const connectToSignaling = (roomId, type) => {
     const clientId = `${type}_${Date.now()}`;
-    const ws = new WebSocket(`${WS_URL}/ws/${clientId}`);
+    const ws = new WebSocket(`${WS_URL}/api/ws/${clientId}`);
     
     // Reset state
     wsReadyRef.current = false;
