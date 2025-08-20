@@ -1,0 +1,56 @@
+version: '3.8'
+
+services:
+  realtime-detection:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - MODEL_PATH=models/yolov5n.onnx
+      - DEVICE=cpu
+      - NUM_THREADS=4
+      - MODE=server
+    volumes:
+      - ./models:/app/models
+      - ./exports:/app/exports
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+  # For development with hot reload
+  dev-backend:
+    build: .
+    ports:
+      - "8001:8000"
+    environment:
+      - MODEL_PATH=models/yolov5n.onnx
+      - DEVICE=cpu
+      - NUM_THREADS=4
+      - PYTHONPATH=/app
+    volumes:
+      - ./backend:/app/backend
+      - ./models:/app/models
+      - ./exports:/app/exports
+    command: ["python", "-m", "uvicorn", "backend.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]
+    restart: unless-stopped
+    profiles: ["dev"]
+
+  # MongoDB for status tracking (optional)
+  mongodb:
+    image: mongo:7.0
+    ports:
+      - "27017:27017"
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=admin
+      - MONGO_INITDB_ROOT_PASSWORD=password123
+    volumes:
+      - mongodb_data:/data/db
+    restart: unless-stopped
+    profiles: ["dev"]
+
+volumes:
+  mongodb_data:

@@ -1,0 +1,78 @@
+# Git
+.git
+.gitignore
+
+# Documentation
+README.md
+docs/
+
+# Development files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Node modules and build artifacts
+node_modules/
+frontend/build/
+frontend/.next/
+frontend/dist/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Large model files (download at runtime)
+*.pt
+*.onnx
+models/*.pt
+models/*.onnx
+
+# Exports and generated files
+exports/
+metrics.json
+benchmark_results/
+
+# Development databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# System files
+*.pid
+*.seed
+*.pid.lock
+
+# Docker files (except the ones we need)
+docker-compose.override.yml
