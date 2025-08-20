@@ -47,50 +47,107 @@ const App = () => {
     }
   };
 
+  // WebSocket message queue for handling messages before connection is ready
+  const messageQueueRef = useRef([]);
+  const wsReadyRef = useRef(false);
+
+  // Safe WebSocket send function
+  const sendWebSocketMessage = useCallback((ws, message) => {
+    if (ws && ws.readyState === WebSocket.OPEN && wsReadyRef.current) {
+      try {
+        ws.send(JSON.stringify(message));
+        return true;
+      } catch (error) {
+        console.error('Failed to send WebSocket message:', error);
+        return false;
+      }
+    } else {
+      // Queue message for later if not ready
+      console.log('WebSocket not ready, queueing message:', message.type);
+      messageQueueRef.current.push(message);
+      return false;
+    }
+  }, []);
+
+  // Process queued messages once WebSocket is ready
+  const processQueuedMessages = useCallback((ws) => {
+    if (messageQueueRef.current.length > 0) {
+      console.log(`Processing ${messageQueueRef.current.length} queued messages`);
+      const messages = [...messageQueueRef.current];
+      messageQueueRef.current = [];
+      
+      messages.forEach((message) => {
+        setTimeout(() => {
+          sendWebSocketMessage(ws, message);
+        }, 100); // Small delay between messages
+      });
+    }
+  }, [sendWebSocketMessage]);
+
   // Connect to signaling server
   const connectToSignaling = (roomId, type) => {
     const clientId = `${type}_${Date.now()}`;
     const ws = new WebSocket(`${WS_URL}/ws/${clientId}`);
     
+    // Reset state
+    wsReadyRef.current = false;
+    messageQueueRef.current = [];
+    
     ws.onopen = () => {
       console.log('Connected to signaling server');
-      ws.send(JSON.stringify({
+      wsReadyRef.current = true;
+      
+      // Send join room message
+      sendWebSocketMessage(ws, {
         type: 'join_room',
         room_id: roomId
-      }));
+      });
+      
       setConnectionType(type);
+      
+      // Process any queued messages
+      setTimeout(() => processQueuedMessages(ws), 500);
     };
 
     ws.onmessage = async (event) => {
-      const message = JSON.parse(event.data);
-      
-      switch (message.type) {
-        case 'joined':
-          console.log('Joined room:', message.room_id);
-          if (type === 'viewer') {
-            setupPeerConnection(ws, roomId, false);
-          }
-          break;
-        case 'offer':
-          if (type === 'phone') {
-            await handleOffer(message.offer, ws, roomId);
-          }
-          break;
-        case 'answer':
-          if (peerRef.current) {
-            await peerRef.current.setRemoteDescription(new RTCSessionDescription(message.answer));
-          }
-          break;
-        case 'ice_candidate':
-          if (peerRef.current) {
-            await peerRef.current.addIceCandidate(new RTCIceCandidate(message.candidate));
-          }
-          break;
+      try {
+        const message = JSON.parse(event.data);
+        
+        switch (message.type) {
+          case 'joined':
+            console.log('Joined room:', message.room_id);
+            if (type === 'viewer') {
+              setupPeerConnection(ws, roomId, false);
+            }
+            break;
+          case 'offer':
+            if (type === 'phone') {
+              await handleOffer(message.offer, ws, roomId);
+            }
+            break;
+          case 'answer':
+            if (peerRef.current) {
+              await peerRef.current.setRemoteDescription(new RTCSessionDescription(message.answer));
+            }
+            break;
+          case 'ice_candidate':
+            if (peerRef.current && message.candidate) {
+              await peerRef.current.addIceCandidate(new RTCIceCandidate(message.candidate));
+            }
+            break;
+        }
+      } catch (error) {
+        console.error('Error processing WebSocket message:', error);
       }
     };
 
-    ws.onclose = () => {
-      console.log('Disconnected from signaling server');
+    ws.onerror = (error) => {
+      console.error('WebSocket error:', error);
+    };
+
+    ws.onclose = (event) => {
+      console.log('Disconnected from signaling server', event.code, event.reason);
+      wsReadyRef.current = false;
       setIsConnected(false);
     };
 
@@ -105,11 +162,17 @@ const App = () => {
 
     pc.onicecandidate = (event) => {
       if (event.candidate) {
-        ws.send(JSON.stringify({
+        const success = sendWebSocketMessage(ws, {
           type: 'ice_candidate',
           room_id: roomId,
           candidate: event.candidate
-        }));
+        });
+        
+        if (success) {
+          console.log('ICE candidate sent successfully');
+        } else {
+          console.log('ICE candidate queued for later delivery');
+        }
       }
     };
 
