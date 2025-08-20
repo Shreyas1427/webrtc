@@ -15,7 +15,7 @@ const generateQRCode = (text) => {
 
 const App = () => {
   const [roomId, setRoomId] = useState(null);
-  const [isConnected, setIsConnected] = useState(false);
+  const [connectionStatus, setConnectionStatus] = useState('disconnected'); // 'disconnected', 'connecting', 'connected', 'error'
   const [connectionType, setConnectionType] = useState('viewer'); // 'phone' or 'viewer'
   const [detections, setDetections] = useState([]);
   const [mode, setMode] = useState('server'); // 'server' or 'wasm'
