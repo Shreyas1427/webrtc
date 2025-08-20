@@ -411,8 +411,11 @@ const App = () => {
             <Card className="bg-slate-800/50 border-slate-700">
               <CardHeader>
                 <CardTitle className="text-white flex items-center gap-2">
-                  <Wifi className="text-green-400" />
-                  Live Stream {isConnected && <Badge variant="secondary" className="bg-green-500">Connected</Badge>}
+                  <Wifi className={`${getConnectionStatusColor()}`} />
+                  Live Stream 
+                  <Badge variant="secondary" className={`${getConnectionBadgeClass()}`}>
+                    {getConnectionStatusText()}
+                  </Badge>
                 </CardTitle>
               </CardHeader>
               <CardContent>
