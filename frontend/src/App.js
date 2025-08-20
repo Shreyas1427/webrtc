@@ -145,13 +145,17 @@ const App = () => {
 
     ws.onerror = (error) => {
       console.error('WebSocket error:', error);
+      setConnectionStatus('error');
     };
 
     ws.onclose = (event) => {
       console.log('Disconnected from signaling server', event.code, event.reason);
       wsReadyRef.current = false;
       setIsConnected(false);
+      setConnectionStatus('disconnected');
     };
+
+    setConnectionStatus('connecting');
 
     wsRef.current = ws;
   };
