@@ -1,0 +1,2544 @@
+{
+  "benchmark_info": {
+    "duration_seconds": 30,
+    "actual_duration": 30.05880045890808,
+    "start_time": "2025-08-20T18:17:19.430684",
+    "end_time": "2025-08-20T18:17:49.491340",
+    "frames_processed": 432,
+    "frames_attempted": 432,
+    "mode": "server"
+  },
+  "latency_metrics": {
+    "end_to_end": {
+      "median_ms": 37.0,
+      "p95_ms": 78.0,
+      "min_ms": 35.0,
+      "max_ms": 244.0,
+      "mean_ms": 44.682870370370374,
+      "std_ms": 18.202662684289102
+    },
+    "server_processing": {
+      "median_ms": 30.0,
+      "p95_ms": 31.0,
+      "min_ms": 30.0,
+      "max_ms": 34.0,
+      "mean_ms": 30.324074074074073,
+      "std_ms": 0.5540875666806364
+    },
+    "network": {
+      "median_ms": 4.0,
+      "p95_ms": 6.0,
+      "min_ms": 3.0,
+      "max_ms": 20.0,
+      "mean_ms": 4.261574074074074,
+      "std_ms": 1.5255858996154965
+    }
+  },
+  "throughput_metrics": {
+    "processed_fps": 14.371830991411853,
+    "target_fps": 15.0,
+    "efficiency_percent": 95.81220660941236,
+    "total_frames": 432,
+    "dropped_frames": 0,
+    "frame_success_rate": 100.0
+  },
+  "bandwidth_metrics": {
+    "uplink_kbps": 5.748732396564741,
+    "downlink_kbps": 28.743661982823706,
+    "total_data_mb": 0.12656250000000002,
+    "estimated": true
+  },
+  "detection_metrics": {
+    "total_detections": 665,
+    "avg_detections_per_frame": 1.5393518518518519,
+    "detection_rate": 74.76851851851852,
+    "class_distribution": {
+      "cat": 124,
+      "bicycle": 135,
+      "car": 126,
+      "dog": 151,
+      "person": 129
+    },
+    "top_detected_classes": [
+      [
+        "dog",
+        151
+      ],
+      [
+        "bicycle",
+        135
+      ],
+      [
+        "person",
+        129
+      ],
+      [
+        "car",
+        126
+      ],
+      [
+        "cat",
+        124
+      ]
+    ]
+  },
+  "system_info": {
+    "python_version": "3.11.13 (main, Aug 13 2025, 11:17:09) [GCC 12.2.0]",
+    "platform": "linux",
+    "inference_backend": "mock_yolov5n",
+    "model_size_mb": 14.5,
+    "cpu_mode": true,
+    "gpu_acceleration": false
+  },
+  "raw_metrics": [
+    {
+      "frame_id": "benchmark_frame_333",
+      "capture_ts": 1755713862563,
+      "recv_ts": 1755713862566,
+      "inference_ts": 1755713862597,
+      "display_ts": 1755713862599,
+      "e2e_latency": 36,
+      "server_latency": 31,
+      "network_latency": 3,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "cat",
+          "score": 0.9491280744902454,
+          "xmin": 0.45841855469633475,
+          "ymin": 0.38181033682270027,
+          "xmax": 0.6956287280762772,
+          "ymax": 0.6247361185266967
+        },
+        {
+          "label": "person",
+          "score": 0.6451904039249808,
+          "xmin": 0.2303592216604584,
+          "ymin": 0.20697648831004678,
+          "xmax": 0.3656931214374534,
+          "ymax": 0.3861294638432932
+        },
+        {
+          "label": "cat",
+          "score": 0.6200465186344855,
+          "xmin": 0.47948598237719664,
+          "ymin": 0.4458541630408558,
+          "xmax": 0.8232297775402181,
+          "ymax": 0.6223998994433803
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_334",
+      "capture_ts": 1755713862630,
+      "recv_ts": 1755713862636,
+      "inference_ts": 1755713862666,
+      "display_ts": 1755713862669,
+      "e2e_latency": 39,
+      "server_latency": 30,
+      "network_latency": 6,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "cat",
+          "score": 0.8554208664137266,
+          "xmin": 0.4011067702253469,
+          "ymin": 0.4681405625268845,
+          "xmax": 0.5224754367481358,
+          "ymax": 0.848791719107182
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_335",
+      "capture_ts": 1755713862697,
+      "recv_ts": 1755713862701,
+      "inference_ts": 1755713862731,
+      "display_ts": 1755713862774,
+      "e2e_latency": 77,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "person",
+          "score": 0.7822429712395833,
+          "xmin": 0.20721912260474215,
+          "ymin": 0.4771668331913269,
+          "xmax": 0.424079825559286,
+          "ymax": 0.8399253621043823
+        },
+        {
+          "label": "car",
+          "score": 0.6581460079283997,
+          "xmin": 0.23142064934545448,
+          "ymin": 0.22584079506725485,
+          "xmax": 0.5575860680103529,
+          "ymax": 0.3753320872254523
+        },
+        {
+          "label": "car",
+          "score": 0.8716173553264858,
+          "xmin": 0.1039796210830223,
+          "ymin": 0.4610617497144772,
+          "xmax": 0.32144109755808825,
+          "ymax": 0.7064036787636379
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_336",
+      "capture_ts": 1755713862774,
+      "recv_ts": 1755713862777,
+      "inference_ts": 1755713862808,
+      "display_ts": 1755713862810,
+      "e2e_latency": 36,
+      "server_latency": 31,
+      "network_latency": 3,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "dog",
+          "score": 0.6656939696059241,
+          "xmin": 0.1952033412871068,
+          "ymin": 0.24983049530072596,
+          "xmax": 0.5056421231498305,
+          "ymax": 0.589273554988777
+        },
+        {
+          "label": "cat",
+          "score": 0.6478647665419923,
+          "xmin": 0.3575968482425662,
+          "ymin": 0.3452338884397549,
+          "xmax": 0.7406922366318254,
+          "ymax": 0.4800484103554132
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_337",
+      "capture_ts": 1755713862841,
+      "recv_ts": 1755713862845,
+      "inference_ts": 1755713862875,
+      "display_ts": 1755713862878,
+      "e2e_latency": 37,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_338",
+      "capture_ts": 1755713862909,
+      "recv_ts": 1755713862915,
+      "inference_ts": 1755713862946,
+      "display_ts": 1755713862948,
+      "e2e_latency": 39,
+      "server_latency": 31,
+      "network_latency": 6,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_339",
+      "capture_ts": 1755713862976,
+      "recv_ts": 1755713862980,
+      "inference_ts": 1755713863011,
+      "display_ts": 1755713863013,
+      "e2e_latency": 37,
+      "server_latency": 31,
+      "network_latency": 4,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "dog",
+          "score": 0.8450765350044908,
+          "xmin": 0.26939099853049375,
+          "ymin": 0.3569634995151063,
+          "xmax": 0.4270902067526154,
+          "ymax": 0.5436545953394214
+        },
+        {
+          "label": "car",
+          "score": 0.7541861317080063,
+          "xmin": 0.13907784787360075,
+          "ymin": 0.4825138960121569,
+          "xmax": 0.3264450301768257,
+          "ymax": 0.6229807929995893
+        },
+        {
+          "label": "dog",
+          "score": 0.8930781012758499,
+          "xmin": 0.476133613672562,
+          "ymin": 0.16442105676420132,
+          "xmax": 0.6204602683800611,
+          "ymax": 0.543349705413138
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_340",
+      "capture_ts": 1755713863044,
+      "recv_ts": 1755713863047,
+      "inference_ts": 1755713863077,
+      "display_ts": 1755713863080,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 3,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "car",
+          "score": 0.6272320839469399,
+          "xmin": 0.3247106622222935,
+          "ymin": 0.30872926177837845,
+          "xmax": 0.5865297363026974,
+          "ymax": 0.5799907862595814
+        },
+        {
+          "label": "person",
+          "score": 0.6273496760924641,
+          "xmin": 0.19458199530627207,
+          "ymin": 0.10123587313677432,
+          "xmax": 0.513153068287225,
+          "ymax": 0.24349033748552615
+        },
+        {
+          "label": "cat",
+          "score": 0.815713562764796,
+          "xmin": 0.16750938440449561,
+          "ymin": 0.30669322923180925,
+          "xmax": 0.3118991383014162,
+          "ymax": 0.513711239407382
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_341",
+      "capture_ts": 1755713863111,
+      "recv_ts": 1755713863115,
+      "inference_ts": 1755713863145,
+      "display_ts": 1755713863147,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "person",
+          "score": 0.7221858255000964,
+          "xmin": 0.14727122803004558,
+          "ymin": 0.1643455487731132,
+          "xmax": 0.4456340124282645,
+          "ymax": 0.3051252549977055
+        },
+        {
+          "label": "cat",
+          "score": 0.9194126855527275,
+          "xmin": 0.43516945548214225,
+          "ymin": 0.3238998654798465,
+          "xmax": 0.7765861452388108,
+          "ymax": 0.4888331429598019
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_342",
+      "capture_ts": 1755713863178,
+      "recv_ts": 1755713863182,
+      "inference_ts": 1755713863213,
+      "display_ts": 1755713863215,
+      "e2e_latency": 37,
+      "server_latency": 31,
+      "network_latency": 4,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "person",
+          "score": 0.6578681373117455,
+          "xmin": 0.3286899531536748,
+          "ymin": 0.37632182634601563,
+          "xmax": 0.5320196945595679,
+          "ymax": 0.6137698734573799
+        },
+        {
+          "label": "car",
+          "score": 0.835733494028535,
+          "xmin": 0.22879466418448585,
+          "ymin": 0.1422011427400651,
+          "xmax": 0.6258625469192833,
+          "ymax": 0.5120899887707493
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_343",
+      "capture_ts": 1755713863246,
+      "recv_ts": 1755713863249,
+      "inference_ts": 1755713863280,
+      "display_ts": 1755713863323,
+      "e2e_latency": 77,
+      "server_latency": 31,
+      "network_latency": 3,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "bicycle",
+          "score": 0.653487065345662,
+          "xmin": 0.2921491347546006,
+          "ymin": 0.16259829827524755,
+          "xmax": 0.514659095775706,
+          "ymax": 0.4613955372958476
+        },
+        {
+          "label": "dog",
+          "score": 0.8758546492197814,
+          "xmin": 0.4021739215757719,
+          "ymin": 0.22616310207538504,
+          "xmax": 0.5802614336278014,
+          "ymax": 0.3765902647237111
+        },
+        {
+          "label": "person",
+          "score": 0.7050489637183404,
+          "xmin": 0.11089271874761333,
+          "ymin": 0.20129884162193146,
+          "xmax": 0.4637511352170782,
+          "ymax": 0.34907951507042
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_344",
+      "capture_ts": 1755713863323,
+      "recv_ts": 1755713863327,
+      "inference_ts": 1755713863357,
+      "display_ts": 1755713863359,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_345",
+      "capture_ts": 1755713863390,
+      "recv_ts": 1755713863394,
+      "inference_ts": 1755713863425,
+      "display_ts": 1755713863428,
+      "e2e_latency": 38,
+      "server_latency": 31,
+      "network_latency": 4,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "bicycle",
+          "score": 0.896909104684047,
+          "xmin": 0.48883731688588716,
+          "ymin": 0.24568582987424628,
+          "xmax": 0.7826945082669173,
+          "ymax": 0.5930520600571887
+        },
+        {
+          "label": "cat",
+          "score": 0.8912377298543624,
+          "xmin": 0.1537285512592444,
+          "ymin": 0.34774950175016517,
+          "xmax": 0.4153870764662115,
+          "ymax": 0.6966587695202826
+        },
+        {
+          "label": "person",
+          "score": 0.8410998565047453,
+          "xmin": 0.4074607497551833,
+          "ymin": 0.31204305898470297,
+          "xmax": 0.763429187375511,
+          "ymax": 0.5831724249307753
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_346",
+      "capture_ts": 1755713863458,
+      "recv_ts": 1755713863461,
+      "inference_ts": 1755713863491,
+      "display_ts": 1755713863494,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 3,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "dog",
+          "score": 0.8174444147073321,
+          "xmin": 0.41751372605221704,
+          "ymin": 0.21790684135123706,
+          "xmax": 0.7736566703168613,
+          "ymax": 0.5086101857905814
+        },
+        {
+          "label": "car",
+          "score": 0.6538660553867633,
+          "xmin": 0.10246680151405259,
+          "ymin": 0.38975235312642376,
+          "xmax": 0.33077810494748083,
+          "ymax": 0.7317864780000615
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_347",
+      "capture_ts": 1755713863526,
+      "recv_ts": 1755713863532,
+      "inference_ts": 1755713863562,
+      "display_ts": 1755713863565,
+      "e2e_latency": 39,
+      "server_latency": 30,
+      "network_latency": 6,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "car",
+          "score": 0.9388304818360524,
+          "xmin": 0.4794571987422459,
+          "ymin": 0.3385074134764381,
+          "xmax": 0.5928006416811056,
+          "ymax": 0.556003541311658
+        },
+        {
+          "label": "cat",
+          "score": 0.6307466876618011,
+          "xmin": 0.2626646050832065,
+          "ymin": 0.32014696454481395,
+          "xmax": 0.3995991164182475,
+          "ymax": 0.4735370494706209
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_348",
+      "capture_ts": 1755713863593,
+      "recv_ts": 1755713863599,
+      "inference_ts": 1755713863629,
+      "display_ts": 1755713863632,
+      "e2e_latency": 39,
+      "server_latency": 30,
+      "network_latency": 6,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "bicycle",
+          "score": 0.6378856596044096,
+          "xmin": 0.10588138539774149,
+          "ymin": 0.3274985058756932,
+          "xmax": 0.3638829104942394,
+          "ymax": 0.4279143370058955
+        },
+        {
+          "label": "bicycle",
+          "score": 0.7205601092242366,
+          "xmin": 0.18648065519792403,
+          "ymin": 0.3769024316025612,
+          "xmax": 0.5335645279165333,
+          "ymax": 0.7701198594120217
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_349",
+      "capture_ts": 1755713863660,
+      "recv_ts": 1755713863664,
+      "inference_ts": 1755713863694,
+      "display_ts": 1755713863737,
+      "e2e_latency": 77,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_350",
+      "capture_ts": 1755713863737,
+      "recv_ts": 1755713863741,
+      "inference_ts": 1755713863771,
+      "display_ts": 1755713863773,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_351",
+      "capture_ts": 1755713863805,
+      "recv_ts": 1755713863811,
+      "inference_ts": 1755713863841,
+      "display_ts": 1755713863844,
+      "e2e_latency": 39,
+      "server_latency": 30,
+      "network_latency": 6,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "dog",
+          "score": 0.8510422267924882,
+          "xmin": 0.27951402272689285,
+          "ymin": 0.2975567423799175,
+          "xmax": 0.4002720308648289,
+          "ymax": 0.4940713450892666
+        },
+        {
+          "label": "dog",
+          "score": 0.9240979116022051,
+          "xmin": 0.2581161970844973,
+          "ymin": 0.4546101866713317,
+          "xmax": 0.5861249282599651,
+          "ymax": 0.7864961079193122
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_352",
+      "capture_ts": 1755713863872,
+      "recv_ts": 1755713863889,
+      "inference_ts": 1755713863920,
+      "display_ts": 1755713863922,
+      "e2e_latency": 50,
+      "server_latency": 31,
+      "network_latency": 17,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "cat",
+          "score": 0.69282979540094,
+          "xmin": 0.17805764796516052,
+          "ymin": 0.21455017561962553,
+          "xmax": 0.44849051688431174,
+          "ymax": 0.5125083846748926
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_353",
+      "capture_ts": 1755713863939,
+      "recv_ts": 1755713863943,
+      "inference_ts": 1755713863973,
+      "display_ts": 1755713864016,
+      "e2e_latency": 77,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "bicycle",
+          "score": 0.9386943212783297,
+          "xmin": 0.407095333245018,
+          "ymin": 0.34382349861824046,
+          "xmax": 0.528587888094483,
+          "ymax": 0.7303791859516117
+        },
+        {
+          "label": "bicycle",
+          "score": 0.6766680940018956,
+          "xmin": 0.10375595456136258,
+          "ymin": 0.480277755390509,
+          "xmax": 0.36353156385233243,
+          "ymax": 0.722827970846716
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_354",
+      "capture_ts": 1755713864016,
+      "recv_ts": 1755713864019,
+      "inference_ts": 1755713864049,
+      "display_ts": 1755713864053,
+      "e2e_latency": 37,
+      "server_latency": 30,
+      "network_latency": 3,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_355",
+      "capture_ts": 1755713864083,
+      "recv_ts": 1755713864088,
+      "inference_ts": 1755713864118,
+      "display_ts": 1755713864121,
+      "e2e_latency": 38,
+      "server_latency": 30,
+      "network_latency": 5,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "bicycle",
+          "score": 0.7405259180534263,
+          "xmin": 0.1601149393963131,
+          "ymin": 0.18545811470717452,
+          "xmax": 0.3117806422197561,
+          "ymax": 0.36905453597062576
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_356",
+      "capture_ts": 1755713864151,
+      "recv_ts": 1755713864155,
+      "inference_ts": 1755713864185,
+      "display_ts": 1755713864228,
+      "e2e_latency": 77,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "bicycle",
+          "score": 0.7079027664570957,
+          "xmin": 0.3745196781510016,
+          "ymin": 0.4498666722165856,
+          "xmax": 0.6902935735782672,
+          "ymax": 0.7380163668902872
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_357",
+      "capture_ts": 1755713864228,
+      "recv_ts": 1755713864231,
+      "inference_ts": 1755713864261,
+      "display_ts": 1755713864264,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 3,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "bicycle",
+          "score": 0.8375051889656271,
+          "xmin": 0.22153218539004282,
+          "ymin": 0.37895190754199526,
+          "xmax": 0.5636756160944278,
+          "ymax": 0.5796666598112171
+        },
+        {
+          "label": "dog",
+          "score": 0.6661439487701146,
+          "xmin": 0.18924368746571646,
+          "ymin": 0.1619772289906902,
+          "xmax": 0.5839232379023551,
+          "ymax": 0.3034391415500187
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_358",
+      "capture_ts": 1755713864295,
+      "recv_ts": 1755713864298,
+      "inference_ts": 1755713864329,
+      "display_ts": 1755713864331,
+      "e2e_latency": 36,
+      "server_latency": 31,
+      "network_latency": 3,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "person",
+          "score": 0.8516807375275506,
+          "xmin": 0.16614788672482383,
+          "ymin": 0.12612628078720534,
+          "xmax": 0.42992231261461333,
+          "ymax": 0.3492468761827769
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_359",
+      "capture_ts": 1755713864362,
+      "recv_ts": 1755713864368,
+      "inference_ts": 1755713864398,
+      "display_ts": 1755713864401,
+      "e2e_latency": 39,
+      "server_latency": 30,
+      "network_latency": 6,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "car",
+          "score": 0.8588805469147911,
+          "xmin": 0.20070596865049614,
+          "ymin": 0.32771379012930824,
+          "xmax": 0.3990934086490191,
+          "ymax": 0.5464642018255323
+        },
+        {
+          "label": "cat",
+          "score": 0.9272494466856722,
+          "xmin": 0.26626081708056615,
+          "ymin": 0.14769515657070686,
+          "xmax": 0.49961223012696676,
+          "ymax": 0.3433849240045713
+        },
+        {
+          "label": "dog",
+          "score": 0.7948089559140897,
+          "xmin": 0.3425116664013772,
+          "ymin": 0.19012639514593743,
+          "xmax": 0.6370825669713448,
+          "ymax": 0.3541810718294209
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_360",
+      "capture_ts": 1755713864430,
+      "recv_ts": 1755713864434,
+      "inference_ts": 1755713864464,
+      "display_ts": 1755713864466,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "car",
+          "score": 0.7006798095749682,
+          "xmin": 0.49414168987237594,
+          "ymin": 0.12991610542130927,
+          "xmax": 0.7405863745922487,
+          "ymax": 0.2981043068733988
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_361",
+      "capture_ts": 1755713864497,
+      "recv_ts": 1755713864501,
+      "inference_ts": 1755713864531,
+      "display_ts": 1755713864575,
+      "e2e_latency": 78,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "dog",
+          "score": 0.7311337751663458,
+          "xmin": 0.20320003598601383,
+          "ymin": 0.2737534328465217,
+          "xmax": 0.4576565408483984,
+          "ymax": 0.3979033072902205
+        },
+        {
+          "label": "person",
+          "score": 0.6336911379431862,
+          "xmin": 0.28994921230905796,
+          "ymin": 0.23842752327918434,
+          "xmax": 0.50881664305393,
+          "ymax": 0.6179096738471805
+        },
+        {
+          "label": "car",
+          "score": 0.8140690725956298,
+          "xmin": 0.29041198613891794,
+          "ymin": 0.3960772478527188,
+          "xmax": 0.5108855987855719,
+          "ymax": 0.6589637760936833
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_362",
+      "capture_ts": 1755713864575,
+      "recv_ts": 1755713864579,
+      "inference_ts": 1755713864610,
+      "display_ts": 1755713864612,
+      "e2e_latency": 37,
+      "server_latency": 31,
+      "network_latency": 4,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_363",
+      "capture_ts": 1755713864643,
+      "recv_ts": 1755713864647,
+      "inference_ts": 1755713864677,
+      "display_ts": 1755713864679,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_364",
+      "capture_ts": 1755713864711,
+      "recv_ts": 1755713864714,
+      "inference_ts": 1755713864745,
+      "display_ts": 1755713864747,
+      "e2e_latency": 36,
+      "server_latency": 31,
+      "network_latency": 3,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "bicycle",
+          "score": 0.6360587450006173,
+          "xmin": 0.3598514838921856,
+          "ymin": 0.1702822303275916,
+          "xmax": 0.4791563139332371,
+          "ymax": 0.51688512712765
+        },
+        {
+          "label": "person",
+          "score": 0.8554873117514803,
+          "xmin": 0.49572646364256245,
+          "ymin": 0.3693733603282374,
+          "xmax": 0.881032448975951,
+          "ymax": 0.737352787013691
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_365",
+      "capture_ts": 1755713864778,
+      "recv_ts": 1755713864782,
+      "inference_ts": 1755713864812,
+      "display_ts": 1755713864814,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "dog",
+          "score": 0.6582210641739922,
+          "xmin": 0.11419402450064414,
+          "ymin": 0.2970196876238754,
+          "xmax": 0.5005346031789037,
+          "ymax": 0.4783757308811209
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_366",
+      "capture_ts": 1755713864845,
+      "recv_ts": 1755713864849,
+      "inference_ts": 1755713864879,
+      "display_ts": 1755713864882,
+      "e2e_latency": 37,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "dog",
+          "score": 0.8910763101494892,
+          "xmin": 0.196416986349308,
+          "ymin": 0.4675040064766799,
+          "xmax": 0.5843486685625561,
+          "ymax": 0.5726646989930577
+        },
+        {
+          "label": "bicycle",
+          "score": 0.9283382741122048,
+          "xmin": 0.436054544424205,
+          "ymin": 0.18593741930689098,
+          "xmax": 0.8059404312609868,
+          "ymax": 0.4878133403600523
+        },
+        {
+          "label": "bicycle",
+          "score": 0.8946687052844551,
+          "xmin": 0.24983151788795543,
+          "ymin": 0.4015614370364372,
+          "xmax": 0.3516005677899273,
+          "ymax": 0.6499325686682875
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_367",
+      "capture_ts": 1755713864913,
+      "recv_ts": 1755713864917,
+      "inference_ts": 1755713864947,
+      "display_ts": 1755713864950,
+      "e2e_latency": 37,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "bicycle",
+          "score": 0.8412292050936016,
+          "xmin": 0.40452911060254704,
+          "ymin": 0.46699688235267833,
+          "xmax": 0.7844394734386543,
+          "ymax": 0.7856607284284444
+        },
+        {
+          "label": "car",
+          "score": 0.7559699786146155,
+          "xmin": 0.3354844520029084,
+          "ymin": 0.20096721871786066,
+          "xmax": 0.7306119104888671,
+          "ymax": 0.3049671834313601
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_368",
+      "capture_ts": 1755713864980,
+      "recv_ts": 1755713864984,
+      "inference_ts": 1755713865015,
+      "display_ts": 1755713865017,
+      "e2e_latency": 37,
+      "server_latency": 31,
+      "network_latency": 4,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "car",
+          "score": 0.9292225845947932,
+          "xmin": 0.20214771975111714,
+          "ymin": 0.27283715678542353,
+          "xmax": 0.36823852245925115,
+          "ymax": 0.5809035294164469
+        },
+        {
+          "label": "person",
+          "score": 0.71329000077016,
+          "xmin": 0.49226755617446727,
+          "ymin": 0.14493577604171867,
+          "xmax": 0.8312345370012905,
+          "ymax": 0.3114355124889956
+        },
+        {
+          "label": "person",
+          "score": 0.6619267470883061,
+          "xmin": 0.37934974654695996,
+          "ymin": 0.39222743326507226,
+          "xmax": 0.5496393879023957,
+          "ymax": 0.7260263963150463
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_369",
+      "capture_ts": 1755713865047,
+      "recv_ts": 1755713865051,
+      "inference_ts": 1755713865082,
+      "display_ts": 1755713865084,
+      "e2e_latency": 37,
+      "server_latency": 31,
+      "network_latency": 4,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_370",
+      "capture_ts": 1755713865114,
+      "recv_ts": 1755713865118,
+      "inference_ts": 1755713865148,
+      "display_ts": 1755713865150,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "bicycle",
+          "score": 0.8255581816094921,
+          "xmin": 0.136092182069112,
+          "ymin": 0.1514989231575092,
+          "xmax": 0.36495622423010177,
+          "ymax": 0.34459480557627176
+        },
+        {
+          "label": "car",
+          "score": 0.7152035362198929,
+          "xmin": 0.3635775471974739,
+          "ymin": 0.22987833557498738,
+          "xmax": 0.6184962061271109,
+          "ymax": 0.6037111841036852
+        },
+        {
+          "label": "car",
+          "score": 0.6402335993274755,
+          "xmin": 0.2462121535775558,
+          "ymin": 0.4132170321739903,
+          "xmax": 0.5269488996936919,
+          "ymax": 0.6055459855395688
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_371",
+      "capture_ts": 1755713865182,
+      "recv_ts": 1755713865185,
+      "inference_ts": 1755713865216,
+      "display_ts": 1755713865218,
+      "e2e_latency": 36,
+      "server_latency": 31,
+      "network_latency": 3,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_372",
+      "capture_ts": 1755713865249,
+      "recv_ts": 1755713865253,
+      "inference_ts": 1755713865283,
+      "display_ts": 1755713865285,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_373",
+      "capture_ts": 1755713865316,
+      "recv_ts": 1755713865320,
+      "inference_ts": 1755713865350,
+      "display_ts": 1755713865353,
+      "e2e_latency": 37,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_374",
+      "capture_ts": 1755713865383,
+      "recv_ts": 1755713865387,
+      "inference_ts": 1755713865417,
+      "display_ts": 1755713865463,
+      "e2e_latency": 80,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "person",
+          "score": 0.6791405629282717,
+          "xmin": 0.17306618822861597,
+          "ymin": 0.4300754709551854,
+          "xmax": 0.5497129791294371,
+          "ymax": 0.5488203636782948
+        },
+        {
+          "label": "bicycle",
+          "score": 0.8700254557242992,
+          "xmin": 0.28365929400528056,
+          "ymin": 0.3185127900791047,
+          "xmax": 0.46202696123347803,
+          "ymax": 0.47113324187545447
+        },
+        {
+          "label": "car",
+          "score": 0.9276628400005575,
+          "xmin": 0.2827039948999951,
+          "ymin": 0.1770998457869856,
+          "xmax": 0.39258199641706926,
+          "ymax": 0.3307565120016953
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_375",
+      "capture_ts": 1755713865463,
+      "recv_ts": 1755713865468,
+      "inference_ts": 1755713865498,
+      "display_ts": 1755713865501,
+      "e2e_latency": 38,
+      "server_latency": 30,
+      "network_latency": 5,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_376",
+      "capture_ts": 1755713865530,
+      "recv_ts": 1755713865534,
+      "inference_ts": 1755713865564,
+      "display_ts": 1755713865566,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "bicycle",
+          "score": 0.8655663620114034,
+          "xmin": 0.3876669825185921,
+          "ymin": 0.36104583295331283,
+          "xmax": 0.6583773164518965,
+          "ymax": 0.5944098166594217
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_377",
+      "capture_ts": 1755713865597,
+      "recv_ts": 1755713865601,
+      "inference_ts": 1755713865632,
+      "display_ts": 1755713865634,
+      "e2e_latency": 37,
+      "server_latency": 31,
+      "network_latency": 4,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_378",
+      "capture_ts": 1755713865664,
+      "recv_ts": 1755713865669,
+      "inference_ts": 1755713865699,
+      "display_ts": 1755713865701,
+      "e2e_latency": 37,
+      "server_latency": 30,
+      "network_latency": 5,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "car",
+          "score": 0.7944171609308006,
+          "xmin": 0.42198194331954286,
+          "ymin": 0.21593648614628358,
+          "xmax": 0.5788154691685232,
+          "ymax": 0.5915585282517243
+        },
+        {
+          "label": "car",
+          "score": 0.7899793927688172,
+          "xmin": 0.44589872335709013,
+          "ymin": 0.12090972945360874,
+          "xmax": 0.7231605269773437,
+          "ymax": 0.4750833860618932
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_379",
+      "capture_ts": 1755713865731,
+      "recv_ts": 1755713865736,
+      "inference_ts": 1755713865766,
+      "display_ts": 1755713865768,
+      "e2e_latency": 37,
+      "server_latency": 30,
+      "network_latency": 5,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_380",
+      "capture_ts": 1755713865799,
+      "recv_ts": 1755713865802,
+      "inference_ts": 1755713865833,
+      "display_ts": 1755713865835,
+      "e2e_latency": 36,
+      "server_latency": 31,
+      "network_latency": 3,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "car",
+          "score": 0.8417330031288994,
+          "xmin": 0.41372630858608783,
+          "ymin": 0.4716703891264836,
+          "xmax": 0.5988504370654928,
+          "ymax": 0.7190277258918076
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_381",
+      "capture_ts": 1755713865866,
+      "recv_ts": 1755713865870,
+      "inference_ts": 1755713865900,
+      "display_ts": 1755713865903,
+      "e2e_latency": 37,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "dog",
+          "score": 0.7764453501987463,
+          "xmin": 0.49967771114358484,
+          "ymin": 0.26980372282672255,
+          "xmax": 0.7638174015080118,
+          "ymax": 0.4254545820573167
+        },
+        {
+          "label": "dog",
+          "score": 0.6092987728806516,
+          "xmin": 0.472454872832472,
+          "ymin": 0.2527714427486959,
+          "xmax": 0.6279543211744496,
+          "ymax": 0.49342778072796445
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_382",
+      "capture_ts": 1755713865934,
+      "recv_ts": 1755713865938,
+      "inference_ts": 1755713865968,
+      "display_ts": 1755713865970,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "person",
+          "score": 0.8734242142666628,
+          "xmin": 0.10575112426588773,
+          "ymin": 0.24847413069634605,
+          "xmax": 0.4038889836126517,
+          "ymax": 0.514927000484659
+        },
+        {
+          "label": "car",
+          "score": 0.7062686892555412,
+          "xmin": 0.1949500532317496,
+          "ymin": 0.3069091296084041,
+          "xmax": 0.4216401210782913,
+          "ymax": 0.5690918876326434
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_383",
+      "capture_ts": 1755713866001,
+      "recv_ts": 1755713866005,
+      "inference_ts": 1755713866036,
+      "display_ts": 1755713866038,
+      "e2e_latency": 37,
+      "server_latency": 31,
+      "network_latency": 4,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "car",
+          "score": 0.728423033083717,
+          "xmin": 0.38062436290882784,
+          "ymin": 0.2197272455071608,
+          "xmax": 0.6627954040780951,
+          "ymax": 0.507466505313543
+        },
+        {
+          "label": "car",
+          "score": 0.7483482329148928,
+          "xmin": 0.3603835221315419,
+          "ymin": 0.20188821473815582,
+          "xmax": 0.7340416560983346,
+          "ymax": 0.4407572190983712
+        },
+        {
+          "label": "bicycle",
+          "score": 0.6484766000030138,
+          "xmin": 0.47968384256958674,
+          "ymin": 0.2326578325065104,
+          "xmax": 0.6732256595265634,
+          "ymax": 0.4257488637914952
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_384",
+      "capture_ts": 1755713866068,
+      "recv_ts": 1755713866072,
+      "inference_ts": 1755713866102,
+      "display_ts": 1755713866104,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "bicycle",
+          "score": 0.8046388394121569,
+          "xmin": 0.3674776525280169,
+          "ymin": 0.14529057259407097,
+          "xmax": 0.5933945682033022,
+          "ymax": 0.4222522554740571
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_385",
+      "capture_ts": 1755713866135,
+      "recv_ts": 1755713866139,
+      "inference_ts": 1755713866169,
+      "display_ts": 1755713866172,
+      "e2e_latency": 37,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "car",
+          "score": 0.783019903112622,
+          "xmin": 0.41018806144935305,
+          "ymin": 0.25003303427138346,
+          "xmax": 0.7640433364433314,
+          "ymax": 0.6369321419620931
+        },
+        {
+          "label": "car",
+          "score": 0.7001537567075684,
+          "xmin": 0.28389270338414896,
+          "ymin": 0.22664785815190866,
+          "xmax": 0.46813658481685155,
+          "ymax": 0.500158222560174
+        },
+        {
+          "label": "car",
+          "score": 0.9213358716003215,
+          "xmin": 0.27909322730130415,
+          "ymin": 0.11182173108326698,
+          "xmax": 0.6245160902187353,
+          "ymax": 0.2494450617915271
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_386",
+      "capture_ts": 1755713866203,
+      "recv_ts": 1755713866207,
+      "inference_ts": 1755713866237,
+      "display_ts": 1755713866281,
+      "e2e_latency": 78,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "cat",
+          "score": 0.727283701093844,
+          "xmin": 0.2358409504150974,
+          "ymin": 0.37871547005090656,
+          "xmax": 0.4715290678299858,
+          "ymax": 0.5629988558201648
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_387",
+      "capture_ts": 1755713866281,
+      "recv_ts": 1755713866285,
+      "inference_ts": 1755713866315,
+      "display_ts": 1755713866318,
+      "e2e_latency": 37,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "cat",
+          "score": 0.6201126128507815,
+          "xmin": 0.17105351311714528,
+          "ymin": 0.460138771625373,
+          "xmax": 0.5323628618936262,
+          "ymax": 0.7311149264102679
+        },
+        {
+          "label": "bicycle",
+          "score": 0.7427306856100128,
+          "xmin": 0.48157285193442323,
+          "ymin": 0.150365123401515,
+          "xmax": 0.8529356185639864,
+          "ymax": 0.5093077148051065
+        },
+        {
+          "label": "bicycle",
+          "score": 0.6925424656959089,
+          "xmin": 0.19928416441159247,
+          "ymin": 0.38026097819848215,
+          "xmax": 0.3395046758182223,
+          "ymax": 0.5296406159078633
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_388",
+      "capture_ts": 1755713866348,
+      "recv_ts": 1755713866352,
+      "inference_ts": 1755713866382,
+      "display_ts": 1755713866425,
+      "e2e_latency": 77,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "dog",
+          "score": 0.6721129957513142,
+          "xmin": 0.4433824509978994,
+          "ymin": 0.39590646965300136,
+          "xmax": 0.5857060138944523,
+          "ymax": 0.5807921418059413
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_389",
+      "capture_ts": 1755713866425,
+      "recv_ts": 1755713866428,
+      "inference_ts": 1755713866460,
+      "display_ts": 1755713866503,
+      "e2e_latency": 78,
+      "server_latency": 32,
+      "network_latency": 3,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "car",
+          "score": 0.8885912736142709,
+          "xmin": 0.1980294544310378,
+          "ymin": 0.2828978016442544,
+          "xmax": 0.49341636756123997,
+          "ymax": 0.5704036667717252
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_390",
+      "capture_ts": 1755713866503,
+      "recv_ts": 1755713866507,
+      "inference_ts": 1755713866538,
+      "display_ts": 1755713866540,
+      "e2e_latency": 37,
+      "server_latency": 31,
+      "network_latency": 4,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "cat",
+          "score": 0.8786274361897479,
+          "xmin": 0.2936895384785033,
+          "ymin": 0.21905812749343703,
+          "xmax": 0.5857294522296236,
+          "ymax": 0.3931397223479989
+        },
+        {
+          "label": "cat",
+          "score": 0.8491054458250832,
+          "xmin": 0.29860650622562157,
+          "ymin": 0.4116749004872341,
+          "xmax": 0.5054744195322851,
+          "ymax": 0.5876164366283726
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_391",
+      "capture_ts": 1755713866570,
+      "recv_ts": 1755713866574,
+      "inference_ts": 1755713866604,
+      "display_ts": 1755713866648,
+      "e2e_latency": 78,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "person",
+          "score": 0.6122498311334961,
+          "xmin": 0.28945950745196203,
+          "ymin": 0.267353339487249,
+          "xmax": 0.38959807924666284,
+          "ymax": 0.4304079277181829
+        },
+        {
+          "label": "car",
+          "score": 0.8439966327548588,
+          "xmin": 0.3045731162337776,
+          "ymin": 0.3336628644092947,
+          "xmax": 0.4070329660071378,
+          "ymax": 0.5785699451714451
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_392",
+      "capture_ts": 1755713866648,
+      "recv_ts": 1755713866651,
+      "inference_ts": 1755713866681,
+      "display_ts": 1755713866685,
+      "e2e_latency": 37,
+      "server_latency": 30,
+      "network_latency": 3,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "bicycle",
+          "score": 0.922353975965057,
+          "xmin": 0.4873662074569439,
+          "ymin": 0.25925619920401966,
+          "xmax": 0.8601217101649018,
+          "ymax": 0.5250595447601721
+        },
+        {
+          "label": "person",
+          "score": 0.8702310845624999,
+          "xmin": 0.18428956983932496,
+          "ymin": 0.1549500640531865,
+          "xmax": 0.41561686149028154,
+          "ymax": 0.48179587156142156
+        },
+        {
+          "label": "person",
+          "score": 0.7574246970550282,
+          "xmin": 0.3127022999042235,
+          "ymin": 0.2711876600466217,
+          "xmax": 0.4516641191715333,
+          "ymax": 0.4085326070703531
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_393",
+      "capture_ts": 1755713866715,
+      "recv_ts": 1755713866719,
+      "inference_ts": 1755713866750,
+      "display_ts": 1755713866753,
+      "e2e_latency": 38,
+      "server_latency": 31,
+      "network_latency": 4,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "car",
+          "score": 0.818431858034696,
+          "xmin": 0.31758178933197556,
+          "ymin": 0.2881393725121937,
+          "xmax": 0.5274525041300624,
+          "ymax": 0.6538376893646233
+        },
+        {
+          "label": "dog",
+          "score": 0.6276629029812085,
+          "xmin": 0.30640201930472766,
+          "ymin": 0.12435873375997214,
+          "xmax": 0.6229058493911603,
+          "ymax": 0.2652668149800272
+        },
+        {
+          "label": "car",
+          "score": 0.6428476622953955,
+          "xmin": 0.39546783459369395,
+          "ymin": 0.13777596806532177,
+          "xmax": 0.7362546891478803,
+          "ymax": 0.3507163215588282
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_394",
+      "capture_ts": 1755713866782,
+      "recv_ts": 1755713866786,
+      "inference_ts": 1755713866816,
+      "display_ts": 1755713866819,
+      "e2e_latency": 37,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "dog",
+          "score": 0.6221534224645153,
+          "xmin": 0.14696233136377926,
+          "ymin": 0.211177354414955,
+          "xmax": 0.4569327976859553,
+          "ymax": 0.47206429620293633
+        },
+        {
+          "label": "person",
+          "score": 0.820543901494018,
+          "xmin": 0.2396003828549652,
+          "ymin": 0.3557733424355637,
+          "xmax": 0.4222075004786445,
+          "ymax": 0.7021043544302124
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_395",
+      "capture_ts": 1755713866849,
+      "recv_ts": 1755713866853,
+      "inference_ts": 1755713866883,
+      "display_ts": 1755713866885,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "cat",
+          "score": 0.6958752061461434,
+          "xmin": 0.46880755861189194,
+          "ymin": 0.24852636982493503,
+          "xmax": 0.7922971760061523,
+          "ymax": 0.5915560043391628
+        },
+        {
+          "label": "bicycle",
+          "score": 0.6353181561729652,
+          "xmin": 0.19005796727061364,
+          "ymin": 0.2524802572738532,
+          "xmax": 0.29327573188735734,
+          "ymax": 0.3956399313477905
+        },
+        {
+          "label": "dog",
+          "score": 0.8602600160920921,
+          "xmin": 0.3444576781703991,
+          "ymin": 0.4840144834913025,
+          "xmax": 0.4972306051462725,
+          "ymax": 0.6846390034962611
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_396",
+      "capture_ts": 1755713866917,
+      "recv_ts": 1755713866920,
+      "inference_ts": 1755713866952,
+      "display_ts": 1755713866954,
+      "e2e_latency": 37,
+      "server_latency": 32,
+      "network_latency": 3,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "cat",
+          "score": 0.844946814613424,
+          "xmin": 0.1420294413929137,
+          "ymin": 0.2017365199236248,
+          "xmax": 0.5215159707389174,
+          "ymax": 0.37313306675953734
+        },
+        {
+          "label": "bicycle",
+          "score": 0.9381853947672587,
+          "xmin": 0.4957976520509827,
+          "ymin": 0.38464621861208237,
+          "xmax": 0.7984341690210706,
+          "ymax": 0.6139391262116018
+        },
+        {
+          "label": "dog",
+          "score": 0.8240997298102462,
+          "xmin": 0.3042249410258121,
+          "ymin": 0.3108218115829725,
+          "xmax": 0.59699397713761,
+          "ymax": 0.4857754935992051
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_397",
+      "capture_ts": 1755713866984,
+      "recv_ts": 1755713866988,
+      "inference_ts": 1755713867018,
+      "display_ts": 1755713867020,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "person",
+          "score": 0.6235730437840539,
+          "xmin": 0.2816522440924536,
+          "ymin": 0.34359243430197206,
+          "xmax": 0.4647634022308747,
+          "ymax": 0.4754811707260413
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_398",
+      "capture_ts": 1755713867051,
+      "recv_ts": 1755713867056,
+      "inference_ts": 1755713867087,
+      "display_ts": 1755713867089,
+      "e2e_latency": 38,
+      "server_latency": 31,
+      "network_latency": 5,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "bicycle",
+          "score": 0.7026681819037588,
+          "xmin": 0.22619420683163483,
+          "ymin": 0.4491132315621683,
+          "xmax": 0.5549141604229504,
+          "ymax": 0.731384467366617
+        },
+        {
+          "label": "dog",
+          "score": 0.6748364374525302,
+          "xmin": 0.1845436723091612,
+          "ymin": 0.2820348751142872,
+          "xmax": 0.393306174276502,
+          "ymax": 0.6541789156002273
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_399",
+      "capture_ts": 1755713867118,
+      "recv_ts": 1755713867123,
+      "inference_ts": 1755713867153,
+      "display_ts": 1755713867155,
+      "e2e_latency": 37,
+      "server_latency": 30,
+      "network_latency": 5,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "car",
+          "score": 0.675654319007384,
+          "xmin": 0.4592272408579562,
+          "ymin": 0.2798403806872332,
+          "xmax": 0.8450686655890373,
+          "ymax": 0.4590890868304354
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_400",
+      "capture_ts": 1755713867186,
+      "recv_ts": 1755713867189,
+      "inference_ts": 1755713867219,
+      "display_ts": 1755713867263,
+      "e2e_latency": 77,
+      "server_latency": 30,
+      "network_latency": 3,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "car",
+          "score": 0.6176841200624403,
+          "xmin": 0.14506553264785602,
+          "ymin": 0.3874715514769337,
+          "xmax": 0.3257185168423416,
+          "ymax": 0.5394558529237181
+        },
+        {
+          "label": "bicycle",
+          "score": 0.703334100612998,
+          "xmin": 0.10985791992070451,
+          "ymin": 0.1073538145852358,
+          "xmax": 0.43975843674765547,
+          "ymax": 0.48768681398732844
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_401",
+      "capture_ts": 1755713867263,
+      "recv_ts": 1755713867267,
+      "inference_ts": 1755713867297,
+      "display_ts": 1755713867299,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "dog",
+          "score": 0.6381380821233779,
+          "xmin": 0.3053248358174647,
+          "ymin": 0.25077719545684485,
+          "xmax": 0.6408696227794444,
+          "ymax": 0.5257497799108429
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_402",
+      "capture_ts": 1755713867331,
+      "recv_ts": 1755713867334,
+      "inference_ts": 1755713867365,
+      "display_ts": 1755713867367,
+      "e2e_latency": 36,
+      "server_latency": 31,
+      "network_latency": 3,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "car",
+          "score": 0.7105784339481456,
+          "xmin": 0.14428624738537926,
+          "ymin": 0.2873097066939532,
+          "xmax": 0.32986192041099516,
+          "ymax": 0.6188591134352701
+        },
+        {
+          "label": "dog",
+          "score": 0.876420023505061,
+          "xmin": 0.32066301532631103,
+          "ymin": 0.12926704419999693,
+          "xmax": 0.4585949177403715,
+          "ymax": 0.4844473737844517
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_403",
+      "capture_ts": 1755713867398,
+      "recv_ts": 1755713867401,
+      "inference_ts": 1755713867432,
+      "display_ts": 1755713867434,
+      "e2e_latency": 36,
+      "server_latency": 31,
+      "network_latency": 3,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_404",
+      "capture_ts": 1755713867465,
+      "recv_ts": 1755713867469,
+      "inference_ts": 1755713867499,
+      "display_ts": 1755713867542,
+      "e2e_latency": 77,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "cat",
+          "score": 0.7053741892433881,
+          "xmin": 0.46584179101126144,
+          "ymin": 0.10945939945874734,
+          "xmax": 0.7681631863771547,
+          "ymax": 0.22894116725385072
+        },
+        {
+          "label": "dog",
+          "score": 0.7947161866910419,
+          "xmin": 0.3603937925702113,
+          "ymin": 0.15742905567283239,
+          "xmax": 0.7293924989624383,
+          "ymax": 0.4499425773605741
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_405",
+      "capture_ts": 1755713867542,
+      "recv_ts": 1755713867546,
+      "inference_ts": 1755713867576,
+      "display_ts": 1755713867578,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "cat",
+          "score": 0.9365631956002771,
+          "xmin": 0.39281315312157605,
+          "ymin": 0.4680654060735948,
+          "xmax": 0.7646273158990761,
+          "ymax": 0.5882366383556716
+        },
+        {
+          "label": "dog",
+          "score": 0.6032689534324046,
+          "xmin": 0.14464962842430934,
+          "ymin": 0.30137144580580855,
+          "xmax": 0.4277970406126093,
+          "ymax": 0.69694938865734
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_406",
+      "capture_ts": 1755713867610,
+      "recv_ts": 1755713867613,
+      "inference_ts": 1755713867643,
+      "display_ts": 1755713867646,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 3,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_407",
+      "capture_ts": 1755713867677,
+      "recv_ts": 1755713867681,
+      "inference_ts": 1755713867711,
+      "display_ts": 1755713867754,
+      "e2e_latency": 77,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "car",
+          "score": 0.7238242917503286,
+          "xmin": 0.3988330784726367,
+          "ymin": 0.39005609440332867,
+          "xmax": 0.7415624051479355,
+          "ymax": 0.7601005529408601
+        },
+        {
+          "label": "person",
+          "score": 0.750697839906239,
+          "xmin": 0.25358227595136534,
+          "ymin": 0.3857871782933654,
+          "xmax": 0.48728226392940693,
+          "ymax": 0.7437210191889494
+        },
+        {
+          "label": "dog",
+          "score": 0.7595564141100396,
+          "xmin": 0.36148729670864155,
+          "ymin": 0.17121687270086844,
+          "xmax": 0.5115662995775728,
+          "ymax": 0.5194040280491472
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_408",
+      "capture_ts": 1755713867754,
+      "recv_ts": 1755713867758,
+      "inference_ts": 1755713867789,
+      "display_ts": 1755713867791,
+      "e2e_latency": 37,
+      "server_latency": 31,
+      "network_latency": 4,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "bicycle",
+          "score": 0.8496710697007077,
+          "xmin": 0.2644765632989674,
+          "ymin": 0.19209738428476142,
+          "xmax": 0.5096479508149635,
+          "ymax": 0.46511341852946114
+        },
+        {
+          "label": "cat",
+          "score": 0.782622459577816,
+          "xmin": 0.39609279762532934,
+          "ymin": 0.17389549074732305,
+          "xmax": 0.531550095248764,
+          "ymax": 0.4237754083601786
+        },
+        {
+          "label": "person",
+          "score": 0.7303778234326245,
+          "xmin": 0.3355894100886436,
+          "ymin": 0.34788582539073476,
+          "xmax": 0.679942117247232,
+          "ymax": 0.6134557187995499
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_409",
+      "capture_ts": 1755713867821,
+      "recv_ts": 1755713867825,
+      "inference_ts": 1755713867855,
+      "display_ts": 1755713867858,
+      "e2e_latency": 37,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "dog",
+          "score": 0.6247939525484166,
+          "xmin": 0.15934167167473812,
+          "ymin": 0.3457275020209396,
+          "xmax": 0.4135450606215333,
+          "ymax": 0.46861099010587604
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_410",
+      "capture_ts": 1755713867889,
+      "recv_ts": 1755713867892,
+      "inference_ts": 1755713867923,
+      "display_ts": 1755713867925,
+      "e2e_latency": 36,
+      "server_latency": 31,
+      "network_latency": 3,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "cat",
+          "score": 0.641417211545776,
+          "xmin": 0.30011533067165,
+          "ymin": 0.4590687908351343,
+          "xmax": 0.4506883150237815,
+          "ymax": 0.644908079779721
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_411",
+      "capture_ts": 1755713867956,
+      "recv_ts": 1755713867960,
+      "inference_ts": 1755713867990,
+      "display_ts": 1755713868034,
+      "e2e_latency": 78,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "bicycle",
+          "score": 0.9248071755939052,
+          "xmin": 0.13910994670902946,
+          "ymin": 0.32147113109829833,
+          "xmax": 0.30636590920740414,
+          "ymax": 0.4646346756019557
+        },
+        {
+          "label": "dog",
+          "score": 0.9344268683012031,
+          "xmin": 0.2377220989751123,
+          "ymin": 0.2331887720135309,
+          "xmax": 0.372344668240733,
+          "ymax": 0.45816500741381727
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_412",
+      "capture_ts": 1755713868034,
+      "recv_ts": 1755713868040,
+      "inference_ts": 1755713868070,
+      "display_ts": 1755713868073,
+      "e2e_latency": 39,
+      "server_latency": 30,
+      "network_latency": 6,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_413",
+      "capture_ts": 1755713868102,
+      "recv_ts": 1755713868108,
+      "inference_ts": 1755713868138,
+      "display_ts": 1755713868140,
+      "e2e_latency": 38,
+      "server_latency": 30,
+      "network_latency": 6,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "dog",
+          "score": 0.6966550160988355,
+          "xmin": 0.16024964065835134,
+          "ymin": 0.17319158532667167,
+          "xmax": 0.3804234106694294,
+          "ymax": 0.4759295057342869
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_414",
+      "capture_ts": 1755713868169,
+      "recv_ts": 1755713868176,
+      "inference_ts": 1755713868207,
+      "display_ts": 1755713868209,
+      "e2e_latency": 40,
+      "server_latency": 31,
+      "network_latency": 7,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_415",
+      "capture_ts": 1755713868237,
+      "recv_ts": 1755713868240,
+      "inference_ts": 1755713868271,
+      "display_ts": 1755713868273,
+      "e2e_latency": 36,
+      "server_latency": 31,
+      "network_latency": 3,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "cat",
+          "score": 0.8424774967292594,
+          "xmin": 0.20348309574760376,
+          "ymin": 0.1719300328123765,
+          "xmax": 0.45108761391632635,
+          "ymax": 0.4337145013771574
+        },
+        {
+          "label": "dog",
+          "score": 0.8240754305896071,
+          "xmin": 0.46829561322085045,
+          "ymin": 0.15404198335819377,
+          "xmax": 0.7416708884421698,
+          "ymax": 0.3989577514664804
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_416",
+      "capture_ts": 1755713868304,
+      "recv_ts": 1755713868308,
+      "inference_ts": 1755713868338,
+      "display_ts": 1755713868381,
+      "e2e_latency": 77,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "cat",
+          "score": 0.9332316128166263,
+          "xmin": 0.21475271902361837,
+          "ymin": 0.1110204294607735,
+          "xmax": 0.503357519980749,
+          "ymax": 0.22799666081126546
+        },
+        {
+          "label": "cat",
+          "score": 0.7796796376542059,
+          "xmin": 0.4727146152912821,
+          "ymin": 0.480524678433607,
+          "xmax": 0.8071171989234804,
+          "ymax": 0.628012637170241
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_417",
+      "capture_ts": 1755713868381,
+      "recv_ts": 1755713868385,
+      "inference_ts": 1755713868415,
+      "display_ts": 1755713868418,
+      "e2e_latency": 37,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "car",
+          "score": 0.662544238313446,
+          "xmin": 0.12457802168674373,
+          "ymin": 0.49533419963924374,
+          "xmax": 0.5145909395984141,
+          "ymax": 0.8011301943965194
+        },
+        {
+          "label": "dog",
+          "score": 0.7313262858021924,
+          "xmin": 0.41990905207135254,
+          "ymin": 0.4740572964813926,
+          "xmax": 0.6830495955085699,
+          "ymax": 0.7788596381633126
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_418",
+      "capture_ts": 1755713868448,
+      "recv_ts": 1755713868452,
+      "inference_ts": 1755713868482,
+      "display_ts": 1755713868484,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_419",
+      "capture_ts": 1755713868516,
+      "recv_ts": 1755713868519,
+      "inference_ts": 1755713868550,
+      "display_ts": 1755713868552,
+      "e2e_latency": 36,
+      "server_latency": 31,
+      "network_latency": 3,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_420",
+      "capture_ts": 1755713868583,
+      "recv_ts": 1755713868587,
+      "inference_ts": 1755713868617,
+      "display_ts": 1755713868619,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_421",
+      "capture_ts": 1755713868650,
+      "recv_ts": 1755713868655,
+      "inference_ts": 1755713868685,
+      "display_ts": 1755713868728,
+      "e2e_latency": 78,
+      "server_latency": 30,
+      "network_latency": 5,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_422",
+      "capture_ts": 1755713868728,
+      "recv_ts": 1755713868732,
+      "inference_ts": 1755713868763,
+      "display_ts": 1755713868766,
+      "e2e_latency": 38,
+      "server_latency": 31,
+      "network_latency": 4,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "car",
+          "score": 0.903282649953379,
+          "xmin": 0.19539200039599094,
+          "ymin": 0.3879788634956082,
+          "xmax": 0.5148470593467638,
+          "ymax": 0.6504448762367966
+        },
+        {
+          "label": "car",
+          "score": 0.6427763354639189,
+          "xmin": 0.4055579394200025,
+          "ymin": 0.41448599592247803,
+          "xmax": 0.6373571595488425,
+          "ymax": 0.6782002828290765
+        },
+        {
+          "label": "bicycle",
+          "score": 0.7583704442532683,
+          "xmin": 0.1336000073602274,
+          "ymin": 0.4910180547253602,
+          "xmax": 0.46951042247027774,
+          "ymax": 0.7979110307976736
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_423",
+      "capture_ts": 1755713868795,
+      "recv_ts": 1755713868799,
+      "inference_ts": 1755713868829,
+      "display_ts": 1755713868832,
+      "e2e_latency": 37,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_424",
+      "capture_ts": 1755713868862,
+      "recv_ts": 1755713868866,
+      "inference_ts": 1755713868896,
+      "display_ts": 1755713868939,
+      "e2e_latency": 77,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 3,
+      "detections": [
+        {
+          "label": "person",
+          "score": 0.809843151325718,
+          "xmin": 0.16341307462477367,
+          "ymin": 0.36961474627365376,
+          "xmax": 0.2663976365287912,
+          "ymax": 0.7210895268705644
+        },
+        {
+          "label": "person",
+          "score": 0.6816962118917915,
+          "xmin": 0.15013884244744158,
+          "ymin": 0.2091349144952735,
+          "xmax": 0.427391342983388,
+          "ymax": 0.37155431674462064
+        },
+        {
+          "label": "bicycle",
+          "score": 0.7244890865192446,
+          "xmin": 0.17666277670025626,
+          "ymin": 0.28408940762333723,
+          "xmax": 0.5671353672548998,
+          "ymax": 0.6545501577346129
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_425",
+      "capture_ts": 1755713868939,
+      "recv_ts": 1755713868944,
+      "inference_ts": 1755713868974,
+      "display_ts": 1755713868977,
+      "e2e_latency": 38,
+      "server_latency": 30,
+      "network_latency": 5,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "car",
+          "score": 0.6385104036354876,
+          "xmin": 0.2219582542561462,
+          "ymin": 0.33545775915307435,
+          "xmax": 0.4539219992673741,
+          "ymax": 0.4668703999643899
+        },
+        {
+          "label": "cat",
+          "score": 0.7373206158482567,
+          "xmin": 0.18512964870969373,
+          "ymin": 0.4859635154754921,
+          "xmax": 0.38027308152965317,
+          "ymax": 0.6804811946935876
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_426",
+      "capture_ts": 1755713869006,
+      "recv_ts": 1755713869010,
+      "inference_ts": 1755713869040,
+      "display_ts": 1755713869042,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "car",
+          "score": 0.8036142022173463,
+          "xmin": 0.2592494848254049,
+          "ymin": 0.4156598540993388,
+          "xmax": 0.40734018128044586,
+          "ymax": 0.6757239963992804
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_427",
+      "capture_ts": 1755713869074,
+      "recv_ts": 1755713869078,
+      "inference_ts": 1755713869108,
+      "display_ts": 1755713869110,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "dog",
+          "score": 0.6377853924689949,
+          "xmin": 0.1547483963483295,
+          "ymin": 0.4547222480541844,
+          "xmax": 0.2941032254661461,
+          "ymax": 0.5659246314244555
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_428",
+      "capture_ts": 1755713869141,
+      "recv_ts": 1755713869145,
+      "inference_ts": 1755713869175,
+      "display_ts": 1755713869219,
+      "e2e_latency": 78,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 1,
+      "detections": [
+        {
+          "label": "bicycle",
+          "score": 0.7553906392171094,
+          "xmin": 0.15118638311342464,
+          "ymin": 0.41441840322019385,
+          "xmax": 0.3261484973390146,
+          "ymax": 0.7814934671612916
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_429",
+      "capture_ts": 1755713869219,
+      "recv_ts": 1755713869224,
+      "inference_ts": 1755713869254,
+      "display_ts": 1755713869256,
+      "e2e_latency": 37,
+      "server_latency": 30,
+      "network_latency": 5,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_430",
+      "capture_ts": 1755713869287,
+      "recv_ts": 1755713869290,
+      "inference_ts": 1755713869320,
+      "display_ts": 1755713869323,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 3,
+      "detections_count": 0,
+      "detections": []
+    },
+    {
+      "frame_id": "benchmark_frame_431",
+      "capture_ts": 1755713869354,
+      "recv_ts": 1755713869358,
+      "inference_ts": 1755713869388,
+      "display_ts": 1755713869390,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 2,
+      "detections": [
+        {
+          "label": "cat",
+          "score": 0.9410295925970268,
+          "xmin": 0.42975553117724863,
+          "ymin": 0.16302901599481767,
+          "xmax": 0.5752663407318253,
+          "ymax": 0.5398778144253114
+        },
+        {
+          "label": "bicycle",
+          "score": 0.6896946456496813,
+          "xmin": 0.15645188934399964,
+          "ymin": 0.1200033257186549,
+          "xmax": 0.3228810148580761,
+          "ymax": 0.24789023622154077
+        }
+      ]
+    },
+    {
+      "frame_id": "benchmark_frame_432",
+      "capture_ts": 1755713869421,
+      "recv_ts": 1755713869425,
+      "inference_ts": 1755713869455,
+      "display_ts": 1755713869457,
+      "e2e_latency": 36,
+      "server_latency": 30,
+      "network_latency": 4,
+      "detections_count": 0,
+      "detections": []
+    }
+  ]
+}
