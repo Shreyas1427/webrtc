@@ -199,11 +199,11 @@ const App = () => {
           return pc.setLocalDescription(offer);
         })
         .then(() => {
-          ws.send(JSON.stringify({
+          sendWebSocketMessage(ws, {
             type: 'offer',
             room_id: roomId,
             offer: pc.localDescription
-          }));
+          });
         })
         .catch(error => console.error('Error setting up phone stream:', error));
     }
@@ -217,9 +217,9 @@ const App = () => {
       setupPeerConnection(ws, roomId, false);
     }
 
-    await peerRef.current.setRemoteDescription(new RTCSessionDescription(offer));
-    
     try {
+      await peerRef.current.setRemoteDescription(new RTCSessionDescription(offer));
+      
       const stream = await navigator.mediaDevices.getUserMedia({ 
         video: { facingMode: 'environment' }, 
         audio: false 
@@ -231,11 +231,11 @@ const App = () => {
       const answer = await peerRef.current.createAnswer();
       await peerRef.current.setLocalDescription(answer);
       
-      ws.send(JSON.stringify({
+      sendWebSocketMessage(ws, {
         type: 'answer',
         room_id: roomId,
         answer: peerRef.current.localDescription
-      }));
+      });
       
       setIsConnected(true);
     } catch (error) {
