@@ -148,7 +148,7 @@ class ObjectDetectionAPITester:
         
         ws_url = self.base_url.replace('https://', 'wss://').replace('http://', 'ws://')
         client_id = f"test_client_{int(time.time())}"
-        full_ws_url = f"{ws_url}/ws/{client_id}"
+        full_ws_url = f"{ws_url}/api/ws/{client_id}"
         
         print(f"   WebSocket URL: {full_ws_url}")
         
