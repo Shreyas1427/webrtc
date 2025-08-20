@@ -155,26 +155,44 @@ async def detect_objects(frame_data: FrameData):
     """Process frame for object detection - server mode"""
     recv_ts = int(time.time() * 1000)
     
-    # TODO: Implement YOLOv5n inference here
-    # For now, return mock detections
+    # Mock object detection processing
     inference_start = int(time.time() * 1000)
     
-    # Simulate processing time
-    await asyncio.sleep(0.05)  # 50ms processing time
+    # Simulate processing time (20-50ms for real-time performance)
+    await asyncio.sleep(0.03)  # 30ms processing time
     
     inference_ts = int(time.time() * 1000)
     
-    # Mock detections
-    mock_detections = [
-        Detection(
-            label="person",
-            score=0.85,
-            xmin=0.1,
-            ymin=0.2,
-            xmax=0.4,
-            ymax=0.8
+    # Generate mock detections based on frame_id for consistency
+    import hashlib
+    hash_seed = int(hashlib.md5(frame_data.frame_id.encode()).hexdigest()[:8], 16)
+    import random
+    random.seed(hash_seed)
+    
+    # Generate 0-3 random detections
+    num_detections = random.randint(0, 3)
+    mock_detections = []
+    
+    classes = ["person", "car", "dog", "cat", "bicycle"]
+    
+    for i in range(num_detections):
+        # Generate random but consistent bounding boxes
+        xmin = random.uniform(0.1, 0.5)
+        ymin = random.uniform(0.1, 0.5)
+        width = random.uniform(0.1, 0.4)
+        height = random.uniform(0.1, 0.4)
+        xmax = min(xmin + width, 0.9)
+        ymax = min(ymin + height, 0.9)
+        
+        detection = Detection(
+            label=random.choice(classes),
+            score=random.uniform(0.6, 0.95),
+            xmin=xmin,
+            ymin=ymin,
+            xmax=xmax,
+            ymax=ymax
         )
-    ]
+        mock_detections.append(detection)
     
     result = DetectionResult(
         frame_id=frame_data.frame_id,
